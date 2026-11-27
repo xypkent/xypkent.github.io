@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a PhD student at the <a href="https://www.hkust-gz.edu.cn/">Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by Professor <a href="https://luoyuyu.vip/">Yuyu Luo</a>. My current research interests focus on **data agents** and **intelligent data visualization**.
+I am a PhD student at the <a href="https://www.hkust-gz.edu.cn/">Hong Kong University of Science and Technology (Guangzhou)</a>. My primary supervisor is Professor <a href="https://luoyuyu.vip/">Yuyu Luo</a>, and my co-supervisor is Professor <a href="https://sites.google.com/view/chuxiaowen/home">Xiaowen Chu</a>. My current research interests focus on **data agents** and **intelligent data visualization**.
 
 My research aims to develop intelligent systems that can autonomously interact with data and create effective visualizations, enabling both experts and non-experts to effectively explore and understand complex data through advanced AI-powered techniques.
 
