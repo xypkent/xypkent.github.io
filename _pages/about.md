@@ -78,6 +78,22 @@ My research aims to develop intelligent systems that can autonomously interact w
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">VINCI 2026</div><a href="/images/videomaster.png"><img src='images/videomaster.png' alt="VideoMaster workflow for planning, rendering, and editing a data video" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[VideoMaster: Directing Data Videos with Cinematic Narrative](https://vinci-symp.org/schedule.html)
+
+Yile Luo, **Yupeng Xie**<sup>✉</sup>, Weikai Yang<sup>✉</sup><br>
+<small>✉ Corresponding authors</small>
+
+*International Symposium on Visual Information Communication and Interaction (VINCI)*, 2026
+
+🏆 [**Best Paper (Technical Paper Track)**](https://vinci-symp.org/awards.html)
+
+VideoMaster uses ten cinematic narrative patterns to guide how a data video sequences evidence, builds suspense, and reveals its findings.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href="/images/dataspace.png"><img src='images/dataspace.png' alt="DataSpace benchmark overview" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -228,10 +244,10 @@ Yuyu Luo, Xuedi Qin, **Yupeng Xie**, Guoliang Li
 - Second Prize at National Level, Grand Prize at Provincial Level in **National E-Business Innovation Competition**
 
 # 🤝 Academic Service
-- **Committee Chair (Publicity & Data)**, KDD Cup 2026: Data Agents for Complex Data Analysis
-- **Program Committee Member**, ADS 2026: The Joint Workshop on Agentic Data Systems and Data-Centric AI (co-located with VLDB 2026)
-- **Reviewer**, International Conference on Learning Representations (ICLR), 2026
-- **Top Reviewer**, Conference on Neural Information Processing Systems (NeurIPS), 2026
+
+- **Reviewer** — NeurIPS 2027, NeurIPS 2026 (**Top Reviewer**), ICLR 2026
+- **Program Committee Member** — IJCAI 2027, ADS 2026 (VLDB Workshop)
+- **Committee Chair (Publicity & Data)** — KDD Cup 2026, Data Agents Track
 
 # 📖 Educations
 - *2025.03 - now*, PhD in Data Science and Analytics, Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China.
