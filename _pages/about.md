@@ -245,9 +245,9 @@ Yuyu Luo, Xuedi Qin, **Yupeng Xie**, Guoliang Li
 
 # 🤝 Academic Service
 
-- **Reviewer** — NeurIPS 2026 (**Top Reviewer**), ICLR 2026
-- **Program Committee Member** — IJCAI 2027, ADS 2026 (VLDB Workshop)
-- **Committee Chair (Publicity & Data)** — KDD Cup 2026, Data Agents Track
+- **Reviewer:** ICML 2027, NeurIPS 2026 (**Top Reviewer**), ICLR 2026
+- **Program Committee Member:** IJCAI 2027, ADS 2026 (VLDB Workshop)
+- **Committee Chair (Publicity & Data):** KDD Cup 2026, Data Agents Track
 
 # 📖 Educations
 - *2025.03 - now*, PhD in Data Science and Analytics, Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China.
