@@ -16,6 +16,7 @@ My research aims to develop intelligent systems that can autonomously interact w
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper "DataVista" has been accepted at ICLR 2027!
 - *2026.10*: &nbsp;🎉🎉 We released "DataVista," a benchmark for diagnosing multimodal LLMs on data video understanding!
 - *2026.08*: &nbsp;🎉🎉 Our long paper "DataMagic" has been accepted by IEEE VIS 2026!
 - *2026.08*: &nbsp;🎉🎉 We released "DataSpace," a benchmark for verifiable data-agent analytics over heterogeneous workspaces!
@@ -30,14 +31,14 @@ My research aims to develop intelligent systems that can autonomously interact w
 
 # 📝 Selected Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href="/images/datavista.png"><img src='images/datavista.png' alt="DataVista capability hierarchy and construction pipeline" width="100%"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href="/images/datavista.png"><img src='images/datavista.png' alt="DataVista capability hierarchy and construction pipeline" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DataVista: Diagnosing Multimodal LLMs on Data Video Understanding](https://arxiv.org/abs/2610.11993)
 
 **Yupeng Xie**, Zhenyang Wang, Jiayi Zhu, Yinghao Tang, Zhouan Shen, Yiyu Chen, Yuyu Luo
 
-*arXiv preprint arXiv:2610.11993*, 2026
+*International Conference on Learning Representations (ICLR)*, 2027
 
 [[**arXiv**]](https://arxiv.org/abs/2610.11993) [[**GitHub**]](https://github.com/HKUSTDial/DataVista)
 - DataVista is the first benchmark for evaluating multimodal LLMs on data video understanding.
